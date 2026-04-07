@@ -1,0 +1,51 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program Existe;
+
+var
+  x: integer;
+  choix: string;
+  nb: integer;
+  etat : boolean;
+
+begin
+   
+    etat := false;
+    write('donner l"entier a rechercher : ');
+    readln(nb);
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        if (x = nb) then 
+        begin 
+            etat := true;
+        end;
+        
+
+    until (choix = 'fin');
+    
+    if (etat = true) then
+    begin
+        writeln('le nombre a rechercher ', nb , ' est exsite' );
+    end
+    else 
+    begin
+        writeln('le nombre a rechercher', nb , ' n"exsite pas');
+    end;
+        
+    
+      
+end.
+
+
