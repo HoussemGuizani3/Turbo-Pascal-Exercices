@@ -1,0 +1,38 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program Positives;
+
+var
+  x: integer;
+  choix: string;
+  nb: integer;
+  
+
+begin
+    nb := 0;
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        if (x > 0) then
+        begin
+            nb := nb + 1;
+        end;
+
+    until (choix = 'fin');
+    
+    
+        writeln('les nombers Positives est : ', nb);
+end.
+
+
