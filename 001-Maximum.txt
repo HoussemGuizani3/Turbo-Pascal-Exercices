@@ -1,0 +1,45 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program maximum;
+
+var
+  x: integer;
+  choix: string;
+  max: integer;
+  item : boolean;
+
+begin
+    item := false;
+
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        if (item = false) then
+        begin
+            max := x;
+            item := true;
+        end;
+        
+        if (x > max ) then
+        begin 
+            max := x;
+        end;
+
+    until (choix = 'fin');
+    
+    
+        writeln('le maximum est : ', max)
+end.
+
+
