@@ -1,0 +1,38 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program Moyenne;
+
+var
+  x: integer;
+  choix: string;
+  moy, s, nb: integer;
+  
+
+begin
+    nb := 0;
+    s := 0;
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        nb := nb + 1;
+        s := s + x;
+
+    until (choix = 'fin');
+    moy := s div nb;
+    
+    
+        writeln('le moyenne des nombers est : ', moy);
+end.
+
+
