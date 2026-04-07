@@ -1,0 +1,35 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program somme;
+
+var
+  x: integer;
+  choix: string;
+  s: integer;
+  
+
+begin
+    s := 0;
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        s := s + x;
+
+    until (choix = 'fin');
+    
+    
+        writeln('la somme est : ', s);
+end.
+
+
