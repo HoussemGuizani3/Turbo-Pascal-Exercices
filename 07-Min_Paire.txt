@@ -1,0 +1,52 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program Smallest_Even;
+
+var
+  x: integer;
+  choix: string;
+  smallpair, nb: integer;
+  etat, etatt : boolean;
+  
+
+begin
+    
+    etat := false;
+    
+    repeat
+        write('donner un entier : ');
+        readln(x);
+        
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        if (x mod 2 = 0) then
+        begin
+            if (etat = false) or (x < smallpair) then
+            begin
+                smallpair := x;
+                etat := true;
+            end;
+        end;
+        
+        
+    until (choix = 'fin');
+    
+    if (etat = true) then
+    begin
+        writeln('Le plus petit pair est : ', smallpair);
+    end
+    else
+    begin
+        writeln('aucun');
+    end;
+end.
+
+
