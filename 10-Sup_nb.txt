@@ -1,0 +1,45 @@
+{
+
+                            Online Pascal Compiler.
+                Code, Compile, Run and Debug Pascal program online.
+Write your code in this editor and press "Run" button to execute it.
+
+}
+
+
+program Superieurs_X;
+
+var
+  x: integer;
+  choix: string;
+  count, nb: integer;
+  
+
+begin
+   
+    count := 0;
+    write('donner l"entier a comparer : ');
+    readln(nb);
+    repeat
+        write('donner un entier : ');
+        readln(x);
+
+        write('entrez "fin" pour calculer ou "suivant" pour continuer : ');
+        readln(choix);
+        
+        if (x > nb) then 
+        begin 
+            count := count + 1;
+        end;
+        
+
+    until (choix = 'fin');
+    
+    
+        writeln('les entiers Superieurs a ', nb , ' est ', count );
+        
+    
+      
+end.
+
+
